@@ -4,9 +4,9 @@ A simple graphical calculator built with Python and Tkinter. It features a minim
 
 ## Preview
 
-![Error](images/syntax-error.png)
-
 ![Calculator](images/calculator.png)
+
+![Error](images/syntax-error.png)
 
 ## Features
 
